@@ -9,4 +9,5 @@ av
 decart
 python-osc
 requests
+PySide6
 # ndi-python (Instalar manualmente si hay problemas en M4)
